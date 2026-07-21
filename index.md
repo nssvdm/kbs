@@ -1,3 +1,12 @@
+# CRH ESD Knowledge Source Verification
+
+Verification phrase: CRH-KB-TEST-12345
+
+The three recommended requests are:
+- Citrix Access
+- OKTA Application Access
+- Shared Mailbox
+
 # Employee Center - Full Request Catalog (CRH)
 
 ## Homepage Entry Points
